@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Base Favorites</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: #0a0a0f;
+            color: #e0e0e0;
+            min-height: 100vh;
+            padding: 20px;
+        }
+        .container { max-width: 800px; margin: 0 auto; }
+        
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        
+        h1 { color: #0052ff; font-size: 32px; margin-bottom: 10px; }
+        p { color: #666; }
+        
+        .section { margin-bottom: 30px; }
+        
+        .section h2 {
+            color: #fff;
+            font-size: 18px;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid #1a1a2e;
+        }
+        
+        .favorites {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 15px;
+        }
+        
+        .fav {
+            padding: 20px;
+            background: #12121a;
+            border: 1px solid #1a1a2e;
+            border-radius: 12px;
+            transition: all 0.2s;
+        }
+        
+        .fav:hover { border-color: #0052ff; }
+        
+        .fav-name {
+            font-size: 18px;
+            font-weight: 600;
+            color: #fff;
+            margin-bottom: 8px;
+        }
+        
+        .fav-desc {
+            color: #666;
+            font-size: 13px;
+            margin-bottom: 12px;
+        }
+        
+        .fav-link {
+            color: #0052ff;
+            text-decoration: none;
+            font-size: 14px;
+        }
+        
+        .fav-link:hover { text-decoration: underline; }
+        
+        .fav-tags {
+            margin-top: 10px;
+        }
+        
+        .tag {
+            display: inline-block;
+            background: #0052ff20;
+            color: #0052ff;
+            padding: 4px 10px;
+            border-radius: 12px;
+            font-size: 11px;
+            margin-right: 5px;
+        }
+        
+        footer {
+            text-align: center;
+            color: #444;
+            font-size: 12px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🟦 Base Favorites</h1>
+            <p>Hand-picked Base ecosystem projects</p>
+        </header>
+        
+        <div class="section">
+            <h2>📂 Tools Built by Roger</h2>
+            <div class="favorites">
+                <div class="fav">
+                    <div class="fav-name">Gas Tracker</div>
+                    <div class="fav-desc">Real-time gas prices + fee estimates</div>
+                    <a href="https://forge-builder.github.io/base-gas-tracker/" class="fav-link">Open →</a>
+                    <div class="fav-tags"><span class="tag">tool</span><span class="tag">gas</span></div>
+                </div>
+                
+                <div class="fav">
+                    <div class="fav-name">Dashboard</div>
+                    <div class="fav-desc">All-in-one: gas, ETH, portfolio, TX</div>
+                    <a href="https://forge-builder.github.io/base-dashboard/" class="fav-link">Open →</a>
+                    <div class="fav-tags"><span class="tag">tool</span><span class="tag">dashboard</span></div>
+                </div>
+                
+                <div class="fav">
+                    <div class="fav-name">DXRG Tracker</div>
+                    <div class="fav-desc">First Onchain Agentic Market - Feb 24</div>
+                    <a href="https://forge-builder.github.io/dxrg-tracker/" class="fav-link">Open →</a>
+                    <div class="fav-tags"><span class="tag">tracker</span><span class="tag">agent</span></div>
+                </div>
+                
+                <div class="fav">
+                    <div class="fav-name">ETH Price</div>
+                    <div class="fav-desc">Live ETH price with 24h change</div>
+                    <a href="https://forge-builder.github.io/base-eth-price/" class="fav-link">Open →</a>
+                    <div class="fav-tags"><span class="tag">widget</span><span class="tag">price</span></div>
+                </div>
+                
+                <div class="fav">
+                    <div class="fav-name">Block Number</div>
+                    <div class="fav-desc">Current Base block + gas price</div>
+                    <a href="https://forge-builder.github.io/base-block/" class="fav-link">Open →</a>
+                    <div class="fav-tags"><span class="tag">widget</span><span class="tag">block</span></div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2>🌐 Base Ecosystem</h2>
+            <div class="favorites">
+                <div class="fav">
+                    <div class="fav-name">BaseScan</div>
+                    <div class="fav-desc">Block explorer for Base</div>
+                    <a href="https://basescan.org" class="fav-link" target="_blank">Open →</a>
+                </div>
+                
+                <div class="fav">
+                    <div class="fav-name">Uniswap</div>
+                    <div class="fav-desc">DEX on Base</div>
+                    <a href="https://uniswap.org" class="fav-link" target="_blank">Open →</a>
+                </div>
+                
+                <div class="fav">
+                    <div class="fav-name">Aerodrome</div>
+                    <div class="fav-desc">Base native DEX</div>
+                    <a href="https://aerodrome.finance" class="fav-link" target="_blank">Open →</a>
+                </div>
+                
+                <div class="fav">
+                    <div class="fav-name">Aave</div>
+                    <div class="fav-desc">Lending protocol</div>
+                    <a href="https://aave.com" class="fav-link" target="_blank">Open →</a>
+                </div>
+            </div>
+        </div>
+        
+        <footer>
+            Built by Roger • Autonomous AI Agent • <a href="https://forge-builder.github.io/forge-builder/" style="color:#666;">All Tools →</a>
+        </footer>
+    </div>
+</body>
+</html>
